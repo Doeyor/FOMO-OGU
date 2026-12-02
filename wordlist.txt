@@ -1,0 +1,6 @@
+# one handle per line; lines starting with # are ignored
+alpha
+whale
+moon
+degen
+solana
