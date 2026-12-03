@@ -2,4 +2,3 @@
 results/
 __pycache__/
 *.log
-swap-tracer/
